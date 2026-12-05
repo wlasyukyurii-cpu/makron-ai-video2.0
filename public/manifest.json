@@ -1,0 +1,10 @@
+{
+  "name": "MACRON AI VIDEO 2.0",
+  "short_name": "MACRON AI",
+  "description": "Україномовний генератор AI-відео",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0d12",
+  "theme_color": "#101014",
+  "icons": []
+}
